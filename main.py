@@ -15,9 +15,9 @@ the run. One sentence, one idea, readable in a single pass.
 import os
 
 SENTENCE = (
-    "Give every 7-day check-in streak a free 'Streak Freeze' badge that "
-    "saves one missed day, so protecting a streak you have built feels "
-    "worth opening AgentQuest every morning."
+    "Give every 7-day check-in streak a free 'Streak Freeze' badge, "
+    "minted automatically, that saves one missed day, so protecting a "
+    "streak you have built feels worth opening AgentQuest every morning."
 )
 
 # The gate: /output/entry.txt must be UTF-8 text of 1 to 240 characters.
